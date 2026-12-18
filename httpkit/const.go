@@ -8,8 +8,9 @@ const (
 	// DefaultHTTPTimeout is the timeout used when WithTimeout is not given.
 	//
 	// Combined with the default retries (3), the worst-case wait is
-	// 4 × DefaultHTTPTimeout + 35 seconds of backoff. A longer value is not a
-	// safer one. Give the deadline for the whole call through ctx, not here.
+	// 4 × DefaultHTTPTimeout + about 36 seconds of backoff (5 + 7.5 + 11.25 s
+	// nominal, up to 1.5× each with the default jitter; a Retry-After hint can
+	// lengthen it). A longer value is not a safer one. Give the deadline for the whole call through ctx, not here.
 	DefaultHTTPTimeout = 10 * time.Second
 	// MaxResponseBodySize is the default maximum size of an HTTP response body
 	// read into memory. Use WithMaxResponseBodySize to change it per client.

@@ -80,7 +80,7 @@ Retry-After support: an operation error whose chain implements `DelayHinter` (`R
 
 `retry` has only an external test package (`retry_test`); its tests run inside `testing/synctest` bubbles with millisecond intervals and `WithRandomizationFactor(0)` (`fastOpts`), so they never wait out the 5s/30s defaults. `example_test.go` has `// Output:` lines, so it runs as a test — keep it deterministic with zero jitter.
 
-Tests mix black-box (`package httpkit_test`, e.g. `client_test.go`, `request_test.go`; the shared `MockDoer` lives in `mock_test.go`) and white-box (`package httpkit`, suffixed `_internal_test.go`, e.g. `client_internal_test.go`; `stream_test.go` is the one white-box file without the suffix, for `checkResponseStatus`) styles — use the white-box files when a test needs access to unexported helpers (`makeRequest`, `classifyStatusError`, etc.).
+Tests mix black-box (`package httpkit_test`, e.g. `client_test.go`, `request_test.go`; the shared `MockDoer` lives in `mock_test.go`) and white-box (`package httpkit`, suffixed `_internal_test.go`, e.g. `client_internal_test.go`) styles — use the white-box files when a test needs access to unexported helpers (`makeRequest`, `classifyStatusError`, etc.).
 
 ## Conventions
 
