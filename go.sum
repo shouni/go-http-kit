@@ -1,4 +1,4 @@
-github.com/cenkalti/backoff/v7 v7.1.2 h1:QkPCXG4g4H4DaMceD5AG7LQHuXnqmjpifr+3SVsjkbw=
-github.com/cenkalti/backoff/v7 v7.1.2/go.mod h1:qcKBGwsu4hpxHtQ8tWYsQ+ifzx2+sS+Xx/3jfe30lI8=
+github.com/cenkalti/backoff/v7 v7.1.3 h1:IK+utPRJ5V80Qpvvr9KLvtOZYr9jVnHQ6k5TFsC49Rk=
+github.com/cenkalti/backoff/v7 v7.1.3/go.mod h1:qcKBGwsu4hpxHtQ8tWYsQ+ifzx2+sS+Xx/3jfe30lI8=
 github.com/shouni/netarmor v1.5.0 h1:UQyjjPRpcvCna4UQbsys2EiGEqPBj1QiN4QXxrT0O/A=
 github.com/shouni/netarmor v1.5.0/go.mod h1:BeqmhJtYfJ4bw0OpT5pu4HUXHkHHY6y5Wu0BDjsyr28=
